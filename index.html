@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para vos, amor 💖</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- PANTALLA INTRO -->
+<section class="pantalla" id="pantalla-intro">
+  <div class="contenedor carta centro">
+    <p class="texto">
+      Holla mi amorcito hermosho<br><br>
+      Esto es un regalito compensando el regalito de mes y Navidad.
+      Espero que te guste lo que hice para vos, fue hecho con mucho amor,
+      mucho esfuerzo y muchas fallas también 😭.<br><br>
+      Estoy aprendiendo poco a poco a cómo hacer esto, y espero poder
+      hacerte cosas cada vez mejores para vos.<br><br>
+      Espero de corazón que te guste 💕
+    </p>
+
+    <button onclick="empezarJuego()">Empezar 💌</button>
+  </div>
+</section>
+
+
+<!-- PANTALLA JUEGO -->
+<section class="pantalla oculto" id="pantalla-juego">
+  <div class="contenedor">
+    <h1>💘 Juego del amor 💘</h1>
+
+    <div class="pregunta">
+      <p>1) Exactamente fecha en la que nos hicimos parejita?</p>
+      <label><input type="radio" name="p1" value="a"> 11 de agosto</label>
+      <label><input type="radio" name="p1" value="b"> 14 de agosto</label>
+      <label><input type="radio" name="p1" value="c"> 14 de septiembre</label>
+      <label><input type="radio" name="p1" value="d"> 10 de junio</label>
+    </div>
+
+    <div class="pregunta">
+      <p>2) ¿Quién de nosotros dos comenzó a hablar?</p>
+      <label><input type="radio" name="p2" value="a"> El papasito de juani</label>
+      <label><input type="radio" name="p2" value="b"> Tu mingrid</label>
+    </div>
+
+    <div class="pregunta">
+      <p>3) ¿Dónde nos conocimos?</p>
+      <label><input type="radio" name="p3" value="a"> Tfmhard</label>
+      <label><input type="radio" name="p3" value="b"> Miceforce</label>
+      <label><input type="radio" name="p3" value="c"> Tfm</label>
+      <label><input type="radio" name="p3" value="d"> Haxball</label>
+    </div>
+
+    <div class="pregunta">
+      <p>4) ¿En cuál juego nos viciamos más? Podes elegir varias opciones, y dependiendo de eso, tendrás premio</p>
+      <label><input type="checkbox" value="Mobile"> Mobile</label>
+      <label><input type="checkbox" value="Hero's Land"> Hero's Land</label>
+      <label><input type="checkbox" value="CoD"> CoD</label>
+      <label><input type="checkbox" value="Haxball"> Haxball</label>
+    </div>
+
+    <button onclick="verResultados()">Confirmar respuestas 💌</button>
+  </div>
+</section>
+
+<!-- PANTALLA RESULTADOS -->
+<section class="pantalla oculto" id="pantalla-resultados">
+  <div class="contenedor">
+    <h1>📊 Resultados</h1>
+    <div id="resultado"></div>
+    <button onclick="irAPortada()">Continuar 💕</button>
+  </div>
+</section>
+
+<!-- PORTADA CARTA -->
+<section class="pantalla oculto" id="pantalla-portada">
+  <div class="contenedor centro">
+    <h1>💌 Mini carta para mi novio</h1>
+    <button onclick="abrirCarta()">Abrir 💖</button>
+  </div>
+</section>
+
+<!-- CARTA -->
+<section class="pantalla oculto" id="pantalla-carta">
+  <div class="contenedor carta">
+
+    <div class="pagina">
+      <p class="texto">
+        Hollaaaa amor, supongo que ya festejaste el año nuevo vos. 
+        ¿Te acordás cuando te dije que te quería decir algo? Pues lo que quería decirte es que gracias por estar conmigo estos 3 años. 
+        Yo estoy muy agradecida de ya pasar nuestro 3er año nuevo estando juntos aún. 
+        Nunca pasé por esto y tengo mucha suerte de tener una persona como vos en mi vida.
+      </p>
+    </div>
+
+    <div class="pagina oculto">
+      <p class="texto">
+        Te pido perdón si tuve un mal comportamiento este año, perdón también si te agobio y querés hacer tus propias cosas.
+        Vos sabés que yo no tengo amigos y tampoco hablo con nadie, y pues prácticamente vos sos la única persona con la que hablo. 
+        Se me dificulta poder hacer amigos que me duren, pero bueno amor, estoy aprendiendo a estar solita y te espero ahora cada vez que hacés algo, así que perdón por eso.
+      </p>
+    </div>
+
+    <div class="pagina oculto">
+      <p class="texto">
+        Espero que la estés pasando muy lindo y tengas un buen comienzo de año. Espero también pasar muchos años nuevos estando juntos, amor. 
+        Te amodoro muchote y si pudiera te daría de todo, para compensar toda la paciencia que tenés conmigo. Cuarta pagina de la carta Desde el día 1 que me gustás y te amo demasiado. Nuevamente amor, perdón si a veces me enojo o me molesto por cosas pequeñas, a veces me pongo demasiado sensible XD, pero bueno. 
+        Valoro todo lo que me das, dibujos, regalitos, cosas materiales, juegos de pago, TODO lo que vos me des, me encanta, y si eso viene de vos con mucho amor, lo apreciaré mucho más.
+      </p>
+    </div>
+
+    <div class="pagina oculto">
+      <p class="final-lento">
+        Gracias por estar conmigo este tercer año, te amodoro mucho y espero la estés pasando bien kawai. 
+        Te amo mucho amor. 
+        Feliz año nuevo, amorcito. Nunca olvidesss que me encantas y que siempre vas a estar en mi corazoncito.
+        En la siguiente página un regalito para mi bebote hermosho uwu
+      </p>
+
+      <p class="te-amo">
+        Te amo ❤️
+      </p>
+    </div>
+
+    <div class="pagina oculto centro">
+      <p class="texto">Apretá el corazón 💗</p>
+
+      <div class="corazon" onclick="mostrarCheque()">❤️</div>
+
+      <div id="cheque" class="oculto cheque">
+        <h2>💵 Cheque regalo</h2>
+        <p class="monto">$50 USD</p>
+        <p class="nota">para la persona que me hizo feliz desde el 2022</p>
+      </div>
+    </div>
+
+    <button id="btn-siguiente" onclick="siguientePagina()">Siguiente 💕</button>
+  </div>
+</section>
+
+<audio id="musica" loop>
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>

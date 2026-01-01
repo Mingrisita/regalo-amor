@@ -1,0 +1,205 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ffd6e8, #ffeef6);
+}
+
+.pantalla {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contenedor {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+h1 {
+  text-align: center;
+  color: #d63384;
+}
+
+.pregunta {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin: 6px 0;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #ff4d8d;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e63e7a;
+}
+
+.oculto {
+  display: none;
+}
+
+.texto {
+  font-size: 18px;
+  line-height: 1.6;
+  animation: aparecer 2.5s ease;
+}
+
+.texto.grande {
+  font-size: 22px;
+  text-align: center;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.centro {
+  text-align: center;
+}
+
+.carta {
+  text-align: center;
+}
+.corazon {
+  font-size: 60px;
+  cursor: pointer;
+  animation: latido 1.5s infinite;
+}
+
+@keyframes latido {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.cheque {
+  margin-top: 30px;
+  padding: 20px;
+  border: 2px dashed #ff4d8d;
+  border-radius: 15px;
+  background: #fff0f6;
+}
+
+.cheque button {
+  margin-top: 25px;
+}
+
+.cheque .monto {
+  font-size: 32px;
+  font-weight: bold;
+  color: #d63384;
+}
+
+.cheque .nota {
+  font-size: 14px;
+  margin-top: 10px;
+}
+/* contenedor general de la carta */
+.carta-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #fff1f7, #fde2ea);
+  padding: 20px;
+}
+
+/* la carta en sí */
+.carta {
+  background: #ffffff;
+  max-width: 650px;
+  width: 100%;
+  padding: 35px 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: fadeIn 0.6s ease;
+  font-family: 'Playfair Display', serif;
+}
+
+/* texto de la carta */
+.carta p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* botones dentro de la carta */
+.carta button {
+  margin-top: 20px;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.final-lento {
+  font-size: 20px;
+  text-align: center;
+  opacity: 0;
+  animation: aparecerLento 4s ease forwards;
+}
+
+.te-amo {
+  margin-top: 30px;
+  font-size: 36px;
+  text-align: center;
+  color: #d63384;
+  opacity: 0;
+  animation: aparecerLento 6s ease forwards;
+  animation-delay: 2s;
+}
+
+@keyframes aparecerLento {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.te-amo {
+  font-size: 36px;
+  text-align: center;
+  margin-top: 30px;
+  color: #d63384;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 3px solid #d63384;
+  width: 0;
+  animation: escribir 4s steps(20, end) forwards, parpadeo 0.8s infinite;
+}
+
+@keyframes escribir {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes parpadeo {
+  0%, 100% { border-color: transparent; }
+  50% { border-color: #d63384; }
+}
